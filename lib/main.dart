@@ -27,6 +27,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+    debugShowCheckedModeBanner: false,
       title: 'Galore BX Pro',
       theme: AppTheme.materialTheme,
       builder: AppTheme.chromeBuilder,
